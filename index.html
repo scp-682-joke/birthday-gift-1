@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fdf7e4">
+  <title>С днём рождения, мама!</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="page-header" id="top">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top"><span aria-hidden="true">♥</span> Для мамы</a>
+      <nav aria-label="Разделы страницы">
+        <a href="#letters">Поздравления</a>
+        <a href="#wish">Желание</a>
+        <a href="#gallery">Фото</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> Сегодня твой день</p>
+          <h1 id="hero-title">С днём<br> рождения, <em>мама!</em></h1>
+          <p class="hero-note">Пусть сегодня будет много улыбок, тёплых объятий и твоих любимых людей рядом.</p>
+          <a class="button button-primary" href="#letters">Читать поздравления <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="hero-portrait">
+          <div class="hero-mat">
+            <img src="photos/photo_2026-12-23_00-34-30.jpg" alt="Мама на празднике среди воздушных шаров" width="960" height="1280" fetchpriority="high">
+          </div>
+          <span class="spark hero-spark-top" aria-hidden="true">✦</span>
+          <span class="spark hero-spark-bottom" aria-hidden="true">✧</span>
+          <figcaption>Любимой маме <span aria-hidden="true">♥</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="letters" id="letters" aria-labelledby="letters-title">
+      <div class="wrap">
+        <div class="section-heading centered">
+          <span class="heading-star" aria-hidden="true">✦</span>
+          <h2 id="letters-title">Мама, это <em>для тебя</em></h2>
+        </div>
+
+        <article class="letter reveal">
+          <div class="letter-photo photo-lavender">
+            <img src="photos/photo_2026-12-23_00-34-33.jpg" alt="Мама в полосатой кофте" width="960" height="1280" loading="lazy" decoding="async">
+          </div>
+          <div class="letter-copy">
+            <span class="letter-mark" aria-hidden="true">♡</span>
+            <h3>Спасибо за твоё тепло</h3>
+            <p>Мам, спасибо за твою заботу, за разговоры обо всём на свете и за то, что с тобой всегда можно быть собой. Твой голос и твои объятия — самое родное на свете.</p>
+          </div>
+        </article>
+
+        <article class="letter letter-reversed reveal">
+          <div class="letter-photo photo-peach">
+            <img src="photos/photo_2026-12-23_00-34-28.jpg" alt="Мама в красной блузке за столом" width="720" height="1280" loading="lazy" decoding="async">
+          </div>
+          <div class="letter-copy">
+            <span class="letter-mark" aria-hidden="true">✧</span>
+            <h3>Пусть будет больше радости</h3>
+            <p>Желаю тебе крепкого здоровья и побольше дней, когда можно никуда не спешить. Пусть будет время на всё, что ты любишь, и поводы смеяться от души.</p>
+          </div>
+        </article>
+
+        <article class="letter reveal">
+          <div class="letter-photo photo-yellow">
+            <img src="photos/photo_2026-12-23_00-34-40.jpg" alt="Мама на фоне зелени в Бурабае" width="960" height="1280" loading="lazy" decoding="async">
+          </div>
+          <div class="letter-copy">
+            <span class="letter-mark" aria-hidden="true">❋</span>
+            <h3>Пусть сбывается то, о чём мечтаешь</h3>
+            <p>Желаю тебе новых красивых мест, уютных вечеров с близкими и приятных сюрпризов. И пусть хотя бы одна давняя мечта сбудется уже в этом году. Очень тебя люблю, мама!</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wish-section" id="wish" aria-labelledby="wish-title">
+      <div class="wrap">
+        <div class="game">
+          <div class="game-heading">
+            <div>
+              <p class="eyebrow"><span aria-hidden="true">✦</span> Время загадать желание</p>
+              <h2 id="wish-title">Поймай <em>открытку</em></h2>
+              <p id="game-hint" aria-live="polite">Нажми на открытку, чтобы она начала прыгать. Потом поймай её!</p>
+            </div>
+            <figure class="cake-photo" aria-hidden="true">
+              <img src="assets/birthday-cake.jpg" alt="" width="720" height="576" loading="lazy">
+            </figure>
+          </div>
+          <div class="arena" id="arena">
+            <span class="arena-star star-one" aria-hidden="true">✧</span>
+            <span class="arena-star star-two" aria-hidden="true">✦</span>
+            <span class="arena-star star-three" aria-hidden="true">✧</span>
+            <span class="arena-star star-four" aria-hidden="true">✦</span>
+            <button type="button" class="postcard" id="postcard" aria-label="Запустить открытку" aria-describedby="game-hint">
+              <span class="envelope" aria-hidden="true"><span>♥</span></span>
+              <span id="postcard-label">Нажми на меня</span>
+            </button>
+            <form class="wish-sheet" id="wish-form" hidden>
+              <span class="sheet-icon" aria-hidden="true">✦</span>
+              <label for="wish-text">Напиши желание</label>
+              <textarea id="wish-text" name="wish" rows="3" maxlength="500" required placeholder="Я хочу…"></textarea>
+              <button class="button button-primary" type="submit">Загадать <span aria-hidden="true">✦</span></button>
+            </form>
+            <div class="wish-sheet success-sheet" id="wish-success" tabindex="-1" hidden>
+              <span class="sheet-icon" aria-hidden="true">♥</span>
+              <h3>Оно обязательно сбудется!</h3>
+              <a class="button button-primary" href="#gallery">Смотреть фото <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="confetti" id="confetti" aria-hidden="true"></div>
+            <noscript><p class="no-script">Чтобы сыграть и загадать желание, включи JavaScript в браузере.</p></noscript>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="section-heading centered">
+          <span class="heading-star" aria-hidden="true">✦</span>
+          <h2 id="gallery-title">Как хорошо, <em>что ты есть</em></h2>
+          <p>Любимые кадры из семейного альбома.</p>
+        </div>
+        <div class="album">
+          <figure class="album-photo album-wide reveal"><img src="photos/photo_2026-12-23_00-13-54.jpg" alt="Близкие за праздничным столом" loading="lazy" decoding="async"></figure>
+          <figure class="album-photo reveal"><img src="photos/photo_2026-12-23_00-34-38.jpg" alt="Мама и близкий человек на совместном селфи" loading="lazy" decoding="async"></figure>
+          <p class="album-note note-lavender reveal"><span aria-hidden="true">✧</span> Такая красивая</p>
+          <figure class="album-photo reveal"><img src="photos/photo_2026-12-23_00-20-35.jpg" alt="Мама с букетом на совместном снимке" loading="lazy" decoding="async"></figure>
+          <figure class="album-photo reveal"><img src="photos/photo_2026-12-23_00-34-41.jpg" alt="Две женщины фотографируются в Бурабае" loading="lazy" decoding="async"></figure>
+          <figure class="album-photo reveal"><img src="photos/photo_2026-12-23_00-34-49.jpg" alt="Совместное селфи за столом" loading="lazy" decoding="async"></figure>
+          <figure class="album-photo album-wide reveal"><img src="photos/photo_2026-12-23_00-34-43.jpg" alt="Групповое фото на семейном торжестве" loading="lazy" decoding="async"></figure>
+          <p class="album-note note-yellow reveal"><span aria-hidden="true">♥</span> Самая родная</p>
+          <figure class="album-photo reveal"><img src="photos/photo_2026-12-23_00-20-28.jpg" alt="Мама с близким человеком на фоне голубого неба" loading="lazy" decoding="async"></figure>
+          <figure class="album-photo reveal"><img src="photos/photo_2026-12-23_00-34-34.jpg" alt="Две женщины на прогулке в парке" loading="lazy" decoding="async"></figure>
+          <figure class="album-photo album-wide reveal"><img src="photos/photo_2026-12-23_00-34-44.jpg" alt="Большое семейное селфи" loading="lazy" decoding="async"></figure>
+          <figure class="album-photo reveal"><img src="photos/photo_2026-12-23_00-34-50.jpg" alt="Совместное фото на празднике" loading="lazy" decoding="async"></figure>
+          <p class="album-note note-peach reveal"><span aria-hidden="true">✦</span> Добрая и чуткая</p>
+          <figure class="album-photo reveal"><img src="photos/photo_2026-12-23_00-34-42.jpg" alt="Две женщины на совместной фотографии" loading="lazy" decoding="async"></figure>
+          <figure class="album-photo reveal"><img src="photos/photo_2026-12-23_00-34-39.jpg" alt="Мама и близкий человек за домашним столом" loading="lazy" decoding="async"></figure>
+          <figure class="album-photo album-wide reveal"><img src="photos/photo_2026-12-23_00-34-37.jpg" alt="Встреча с близкими за ужином" loading="lazy" decoding="async"></figure>
+          <p class="album-note note-lavender reveal"><span aria-hidden="true">♡</span> Бесконечно любимая</p>
+          <figure class="album-photo reveal"><img src="photos/photo_2026-12-23_00-34-00.jpg" alt="Мама с близкими у праздничного торта" loading="lazy" decoding="async"></figure>
+          <figure class="album-photo reveal"><img src="photos/photo_2026-12-23_00-34-36.jpg" alt="Совместная фотография на свадьбе" loading="lazy" decoding="async"></figure>
+          <figure class="album-photo album-wide reveal"><img src="photos/photo_2026-12-23_00-19-34.jpg" alt="Мама и близкие за домашним ужином" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p><span aria-hidden="true">♥</span> С любовью, маме</p>
+      <a class="photo-credit" href="https://unsplash.com/photos/pink-and-white-candles-on-cake-sznRIlbkUaM">Фото торта · George Zheng</a>
+      <a href="#top">Наверх <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
